@@ -29,7 +29,7 @@ def main():
     z = zipfile.ZipFile(io.BytesIO(stream(key, blob[32:])))
     if any(n.startswith("/") or ".." in n for n in z.namelist()): sys.exit("The package has a wrong file name in it.")
     z.extractall("jepopot")
-    print("Unlocked. Next: read jepopot/app/guide/setup.md and follow part A.")
+    print("Unlocked. Next: read jepopot/app/guide/setup.md and follow it, starting with step 1.")
     for n in sorted(z.namelist()): print("  jepopot/" + n)
 
 if __name__ == "__main__": main()
