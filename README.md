@@ -4,7 +4,7 @@ App sa cellphone na gumagawa ng cinematic motor montage mula sa raw clips mo. Il
 
 ## Ano ang kailangan
 - Claude na may bayad na plan (Pro pataas)
-- iPhone na may Claude app
+- Cellphone na may Claude app (sa iPhone pa lang nasusubukan)
 - Code mula kay Jepopot
 
 ## Paano i-install
