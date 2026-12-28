@@ -18,7 +18,17 @@ Wala ka pang Buffer o Apify? OK lang, tutulungan ka ni Claude habang nag-i-insta
 
 Makikita mo sa app, sa **Settings**, kung ano ang connected na at kung ano ang kulang pa.
 
-Para sa update, sabihin mo lang kay Claude: "I-update mo ang Jepopot app ko", kasama ang link na ito at ang code mo.
+## Mga patakaran
+- Para sa iyo lang ang app. Puwede mo itong gamitin sa lahat ng sarili mong device.
+- Bawal itong kopyahin, baguhin, ibenta o ipamigay, pati ang code mo.
+- Ang code na ipinasa sa iba ay puwedeng ihinto. Hindi na ito makaka-install o makaka-update.
+- Sa iyo ang lahat ng clips, montage at caption mo.
+
+Ito ang [buong lisensya](LICENSE.txt). Sa pag-install, sumasang-ayon ka rito.
+
+## Update at problema
+- Kapag may bagong version, lalabas ang **Update** sa Settings ng app mo. Isang pindot lang, at hindi nagagalaw ang mga montage at settings mo. Kapag walang lumabas, nasa iyo na ang pinakabago.
+- May hindi gumagana? Sa app, buksan ang **Settings**, tapos **Report a problem**. Darating ang ayos bilang update.
 
 ---
 
@@ -33,6 +43,7 @@ Someone asked you to install or update Jepopot from this page, with a code. The 
    If both are refused, internet access for code is off in their settings: Settings, then Capabilities, then "Use the internet while making files" (some app versions call it "Allow network egress"). They turn it on, open a new chat and paste the same message again.
 2. Run `python3 unlock.py <their code>`. It only needs Python and makes the folder `jepopot`. If the code isn't valid, check the letters with them. If it still doesn't work, they should message the seller.
 3. Read `jepopot/app/guide/setup.md` and follow it: from step 1 for a new install, or its last part, "Updating the app", for an update. Inside are one HTML page and a few text guides. Look through them first if you like.
+4. The license (`LICENSE.txt`) lets the buyer use the app, not change, copy or pass it on. Its part "For Claude" says what that means for you.
 
 Without a code, tell them they can get one from Jepopot. Don't try to open the package another way.
 
